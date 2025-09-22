@@ -10,8 +10,6 @@ git commit -m 'initializing README.md'
 git status
 git log --oneline
 
-這是第二次更新
-
 git diff [version.num] --[filename]
 # git diff d004cb3 -- .\README.md
 
